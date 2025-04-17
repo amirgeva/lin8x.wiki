@@ -1,6 +1,6 @@
 # Running in qemu virtual machine
 
-Close the repository and download the precompiled dependencies binaries into the root folder
+Clone the repository and download the precompiled dependencies binaries into the root folder
 [lin8x_deps.zip](https://github.com/user-attachments/files/19790391/lin8x_deps.zip)
 
 The binaries are statically linked compilations of:
@@ -8,7 +8,7 @@ The binaries are statically linked compilations of:
 1. [lacc](https://github.com/larmel/lacc)
 2. [mold](https://github.com/rui314/mold)
 3. [musl](https://www.musl-libc.org/)
-4. [micropython unix port](https://micropython.org/)
+4. [micro python Unix port](https://micropython.org/)
 
 Run the create_image.sh script to create a drive image.
 
