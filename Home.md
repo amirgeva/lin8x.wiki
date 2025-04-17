@@ -23,3 +23,5 @@ Further design decisions are pending, but do not expect them to follow Unix trad
 ***
 
 [Creating an image to run with qemu](qemu-image)
+
+[Compiling & Debugging](Compiling-Debugging)
