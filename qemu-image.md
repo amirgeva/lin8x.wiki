@@ -1,6 +1,6 @@
 # Running in qemu virtual machine
 
-Clone the repository and download the precompiled dependencies binaries into the root folder
+Clone the repository and download and unzip the precompiled dependencies binaries into the root folder
 [lin8x_deps.zip](https://github.com/user-attachments/files/19790391/lin8x_deps.zip)
 
 The binaries are statically linked compilations of:
